@@ -110,3 +110,9 @@ Requires the parent semi-native ACFA port build tree (`compile_commands.json` an
 ## Disclaimer & Fair Play
 
 This project is intended for single-player AI research, Arena benchmarking, and consenting AI-vs-AI / AI-sparring lobbies. Do not use external automation in unconsenting online matches. No copyrighted game assets or binaries are distributed in this repository.
+
+---
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see the [LICENSE](LICENSE) file for details.
