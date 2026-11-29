@@ -1,0 +1,27 @@
+# Build artifacts & game binaries (NEVER commit proprietary/recompiled binaries)
+bin/*.exe
+bin/*.a
+bin/*.obj
+bin/*.log
+build-report.json
+launcher.json.backup
+
+# Python environments & caches
+ml/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Isolated Wine workers, user savedata, DXMT shader caches
+ml/workers/
+
+# Raw training rollouts & rolling backup checkpoints
+ml/data/
+ml/checkpoints/history/
+ml/checkpoints/drifted_backup_*/
+
+# OS / Editor files
+.DS_Store
+*.swp
+.vscode/
+.idea/
